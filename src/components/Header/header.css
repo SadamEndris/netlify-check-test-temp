@@ -1,0 +1,41 @@
+.header_outer_container {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(20, 20, 20, 1);
+  height: 8vh;
+  color: white;
+  transition: background-color 0.5s ease-in; /* Smooth transition for background color */
+  z-index: 1;
+}
+
+.header_outer_container.transparent {
+  background-color: rgba(20, 20, 20, 0.5); /* Transparent background color */
+}
+
+.header_container {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* background-color: yellow; */
+}
+.header_left ul {
+  width: 140%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  list-style: none;
+  cursor: pointer;
+  /* background-color: lightblue; */
+}
+.header_right ul {
+  width: 150%;
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  cursor: pointer;
+  /* background-color: lightgreen; */
+}
